@@ -25,7 +25,7 @@
 
 Summary: Network UPS Tools
 Name: %{packagename}-next
-Version: 2.8.5.1917
+Version: 2.8.5.1999
 Release: 1
 License: GPL-2.0-or-later AND GPL-3.0-or-later
 Url: https://github.com/karellen/nut-next
@@ -624,6 +624,9 @@ fi
 %{_libdir}/pkgconfig/libnutscan.pc
 
 %changelog
+* Fri Dec 04 2026 Karellen Supervisor <supervisor@karellen.co> 2.8.5.1999-1
+- Update 2026-12-04T18:14:01Z (supervisor@karellen.co)
+
 * Thu Dec 03 2026 Karellen Supervisor <supervisor@karellen.co> 2.8.5.1917-1
 - Update 2026-12-03T12:22:19Z (supervisor@karellen.co)
 
